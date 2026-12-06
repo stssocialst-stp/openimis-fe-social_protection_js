@@ -203,7 +203,7 @@ function BenefitPlanSearcher({
 
   return (
     <Searcher
-            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por código, nome..." }}
+            quickSearch={{ filterKey: "name_Icontains", placeholder: "Pesquisar por nome..." }}
             persistFilters
             searcherKey="social_protection_benefit_plans"
       module="socialProtection"
